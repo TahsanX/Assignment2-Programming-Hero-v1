@@ -2,7 +2,7 @@
 
 A RESTful API for software teams to report bugs, suggest features, and coordinate resolutions. Built with Node.js, TypeScript, Express, and PostgreSQL.
 
-**Live URL:** https://devpulse-api.vercel.app
+**Live URL:** http://devpulse-puce.vercel.app/
 
 ---
 
